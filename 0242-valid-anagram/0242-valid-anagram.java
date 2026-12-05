@@ -9,27 +9,28 @@ class Solution {
             return false;
         }
 
-        HashMap<Character, Integer> map = new HashMap<>();
+        int[] arr = new int[26];
 
         for(int i=0; i<sl; i++)
         {
-            Character sc = s.charAt(i);
-            Character st = t.charAt(i);
-
-            map.put(sc, map.getOrDefault(sc, 0) + 1);
-            map.put(st, map.getOrDefault(st, 0) - 1);
-
+            arr[s.charAt(i) - 'a']++;
         }
 
-        for(int i : map.values())
+        for(int i=0; i<tl; i++)
         {
-            if( i != 0)
+            arr[t.charAt(i) - 'a']--;
+        }
+
+        for(int i=0; i<arr.length; i++)
+        {
+            if(arr[i] != 0)
             {
                 return false;
             }
         }
+        
 
         return true;
 
-        }
+    }
 }
