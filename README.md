@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/bhushan-rajput18/leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/bhushan-rajput18/leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/bhushan-rajput18/leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0238-product-of-array-except-self](https://github.com/bhushan-rajput18/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/bhushan-rajput18/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/bhushan-rajput18/leetcode/tree/master/0485-max-consecutive-ones) |
 ## Union-Find
@@ -52,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/bhushan-rajput18/leetcode/tree/master/0347-top-k-frequent-elements) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/bhushan-rajput18/leetcode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
