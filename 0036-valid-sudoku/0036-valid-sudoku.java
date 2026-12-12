@@ -1,11 +1,19 @@
+import java.util.*;
+
 class Solution {
     public boolean isValidSudoku(char[][] board) {
 
-        // 1. Checking all rows
+        HashSet<Character>[] rows = new HashSet[9];
+        HashSet<Character>[] cols = new HashSet[9];
+        HashSet<Character>[] boxes = new HashSet[9];
+
         for(int i = 0; i < 9; i++) {
+            rows[i] = new HashSet<>();
+            cols[i] = new HashSet<>();
+            boxes[i] = new HashSet<>();
+        }
 
-            HashSet<Character> set = new HashSet<>();
-
+        for(int i = 0; i < 9; i++) {
             for(int j = 0; j < 9; j++) {
 
                 char num = board[i][j];
@@ -14,59 +22,18 @@ class Solution {
                     continue;
                 }
 
-                if(set.contains(num)) {
+                int boxIndex = (i / 3) * 3 + (j / 3);
+
+                if(rows[i].contains(num) ||
+                   cols[j].contains(num) ||
+                   boxes[boxIndex].contains(num)) {
+
                     return false;
                 }
 
-                set.add(num);
-            }
-        }
-
-        // 2. Checking all columns
-        for(int j = 0; j < 9; j++) {
-
-            HashSet<Character> set = new HashSet<>();
-
-            for(int i = 0; i < 9; i++) {
-
-                char num = board[i][j];
-
-                if(num == '.') {
-                    continue;
-                }
-
-                if(set.contains(num)) {
-                    return false;
-                }
-
-                set.add(num);
-            }
-        }
-
-        // 3. Checking all 3x3 boxes
-        for(int row = 0; row < 9; row += 3) {
-
-            for(int col = 0; col < 9; col += 3) {
-
-                HashSet<Character> set = new HashSet<>();
-
-                for(int i = row; i < row + 3; i++) {
-
-                    for(int j = col; j < col + 3; j++) {
-
-                        char num = board[i][j];
-
-                        if(num == '.') {
-                            continue;
-                        }
-
-                        if(set.contains(num)) {
-                            return false;
-                        }
-
-                        set.add(num);
-                    }
-                }
+                rows[i].add(num);
+                cols[j].add(num);
+                boxes[boxIndex].add(num);
             }
         }
 
