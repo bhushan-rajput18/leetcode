@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/bhushan-rajput18/leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/bhushan-rajput18/leetcode/tree/master/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/bhushan-rajput18/leetcode/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
 | ------- |
@@ -63,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/bhushan-rajput18/leetcode/tree/master/0036-valid-sudoku) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/bhushan-rajput18/leetcode/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
