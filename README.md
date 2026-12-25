@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/bhushan-rajput18/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/bhushan-rajput18/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/bhushan-rajput18/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/bhushan-rajput18/leetcode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/bhushan-rajput18/leetcode/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/bhushan-rajput18/leetcode/tree/master/0853-car-fleet) |
 ## Union-Find
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhushan-rajput18/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0704-binary-search](https://github.com/bhushan-rajput18/leetcode/tree/master/0704-binary-search) |
 ## Greedy
 |  |
 | ------- |
